@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบลงทะเบียนออนไลน์ | วิทยาลัยเทคนิคสว่างแดนดิน</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-card">
+    
+    <div class="form-header">
+        <h2>ระบบลงทะเบียนนักศึกษาออนไลน์</h2>
+        <p>วิทยาลัยเทคนิคสว่างแดนดิน | แผนกวิชาเทคโนโลยีสารสนเทศ</p>
+    </div>
+
+    <form action="#" method="POST" class="main-form">
+        
+        <div class="form-row">
+            
+            <div class="form-group">
+                <label for="username">ชื่อผู้ใช้งาน (Username)<span>*</span></label>
+                <input type="text" id="username" name="username" class="input-control" 
+                       placeholder="ภาษาอังกฤษตัวพิมพ์เล็ก" required minlength="4" maxlength="15">
+                <span class="field-hint">ความยาวระหว่าง 4 - 15 ตัวอักษร</span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">อีเมลติดต่อ (Email Address)<span>*</span></label>
+                <input type="email" id="email" name="email" class="input-control" 
+                       placeholder="example@mail.com" required>
+                <span class="field-hint">โปรดใช้อีเมลที่เปิดใช้งานจริง</span>
+            </div>
+            
+        </div>
+
+        <div class="form-row">
+            
+            <div class="form-group">
+                <label for="password">รหัสผ่านบัญชีระบบ<span>*</span></label>
+                <input type="password" id="password" name="password" class="input-control" 
+                       placeholder="••••••••" 
+                       required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}">
+                <span class="field-hint">ต้องมีตัวอักษร A-Z, a-z และ 0-9 รวมกันอย่างน้อย 8 ตัว</span>
+            </div>
+
+            <div class="form-group">
+                <label for="edu-level">ระดับชั้นที่ประสงค์สมัครเรียน<span>*</span></label>
+                <select id="edu-level" name="eduLevel" class="input-control" required>
+                    <option value="" disabled selected>-- เลือกวิชา/ระดับชั้น --</option>
+                    <option value="vocational">ปวช. แผนกวิชาเทคโนโลยีสารสนเทศ</option>
+                    <option value="high-vocational">ปวส. แผนกวิชาเทคโนโลยีสารสนเทศ</option>
+                </select>
+            </div>
+            
+        </div>
+
+        <div class="form-group">
+            <label>เพศสภาพตามราชการ<span>*</span></label>
+            <div class="radio-group">
+                <label class="radio-item">
+                    <input type="radio" name="gender" value="male" required> ชาย
+                </label>
+                <label class="radio-item">
+                    <input type="radio" name="gender" value="female"> หญิง
+                </label>
+                <label class="radio-item">
+                    <input type="radio" name="gender" value="other"> ไม่ระบุ
+                </label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="address">ที่อยู่ปัจจุบันประจำทะเบียนบ้าน<span>*</span></label>
+            <textarea id="address" name="address" class="input-control" 
+                      placeholder="กรอกรายละเอียด บ้านเลขที่, หมู่, ถนน, ตำบล, อำเภอ, จังหวัด..." required></textarea>
+        </div>
+
+        <div class="form-group terms-container">
+            <label class="checkbox-item">
+                <input type="checkbox" name="agree" required> 
+                ฉันขอยืนยันว่าข้อความทั้งหมดถูกต้องตามความเป็นจริง และยินยอมให้ระบบบันทึกข้อมูลส่วนบุคคล
+            </label>
+        </div>
+
+        <button type="submit" class="btn-submit">บันทึกข้อมูลและส่งใบสมัคร</button>
+
+    </form>
+</div>
+
+</body>
+</html>
